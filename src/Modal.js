@@ -65,7 +65,7 @@ function Modal({isOpen, onClose}){
                 <input type="date" id="dob" name="dob" value={formData.dob} onChange={handleFormData} required/>
                 <br/>
 
-                <button className="submit-btn" type="submit">Submit</button>
+                <button className="submit-button" type="submit">Submit</button>
 
                  </form>
                 
